@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "prebuild": "node -e \"if(process.platform==='linux'){const fs=require('fs'),cp=require('child_process');const v=JSON.parse(fs.readFileSync('node_modules/rolldown/package.json','utf8')).version;try{require.resolve('@rolldown/binding-linux-x64-gnu')}catch{cp.execSync('npm install --no-save @rolldown/binding-linux-x64-gnu@'+v,{stdio:'inherit'})}}\"",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
