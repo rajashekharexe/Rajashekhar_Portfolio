@@ -28,6 +28,7 @@ const projects: Project[] = [
     description: "Reverse-engineered and built a 100% free, India-ready group expense tracker (Web + Capacitor Android APK) during the National Level Technical Fest at BLDEA CET. Engineered real-time Firebase RTDB multi-device sync via 6-character invite codes, integer-paise Largest-Remainder splits across 5 modes, and scannable UPI QR settlements.",
     tech: ["React", "TypeScript", "Firebase RTDB", "Capacitor APK", "Tailwind CSS", "Cloudflare Pages"],
     image: "/project-splitly.png",
+    gif: "/project-splitly.gif",
     link: "https://splitlyy.pages.dev"
   },
   {
