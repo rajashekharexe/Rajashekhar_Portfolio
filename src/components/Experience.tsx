@@ -122,6 +122,13 @@ export function Experience() {
             {/* Timeline / Highlights */}
             <div className="space-y-4 mb-8 relative z-10 text-sm md:text-base">
               <div className="flex items-start gap-3">
+                <span className="text-emerald-600 font-black text-lg">🥇</span>
+                <div>
+                  <strong className="text-neutral-900 font-bold">1st Prize Winner — INVICTUS 2026-27 (Reverse Engineering)</strong>
+                  <p className="text-neutral-500 text-xs md:text-sm">Reverse-engineered and built Splitly (Web + Android APK) at BLDEA CET Dept. of CSE National Tech Fest (Dec 2026) with live Firebase RTDB sync and UPI QR settlements.</p>
+                </div>
+              </div>
+              <div className="flex items-start gap-3">
                 <span className="text-slate-400 font-black text-lg">🥈</span>
                 <div>
                   <strong className="text-neutral-900 font-bold">2nd Place (Runner-Up) — IEEE GAMEATHON</strong>
@@ -142,27 +149,20 @@ export function Experience() {
                   <p className="text-neutral-500 text-xs md:text-sm">Credential ID: BDA7BFE0C929AE66 · Microsoft (Sep 2026)</p>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
-                <span className="text-blue-500 font-black text-lg">🎯</span>
-                <div>
-                  <strong className="text-neutral-900 font-bold">Academic Distinction in Computer Science (95/100)</strong>
-                  <p className="text-neutral-500 text-xs md:text-sm">Class 12 (PUC) at V B Darbar PU College with an 81% aggregate score.</p>
-                </div>
-              </div>
             </div>
 
             <div className="grid grid-cols-2 gap-8 border-t border-neutral-200 pt-8 relative z-10">
               <div>
                 <span className="block text-4xl md:text-5xl font-display font-black text-neutral-900 mb-1 flex">
-                  <TextRepel text="Top 6%" radius={80} strength={25} />
+                  <TextRepel text="1st Prize" radius={80} strength={25} />
                 </span>
-                <span className="text-xs font-bold uppercase tracking-widest text-neutral-500">IEEE Hackathon</span>
+                <span className="text-xs font-bold uppercase tracking-widest text-neutral-500">INVICTUS 2026-27</span>
               </div>
               <div>
                 <span className="block text-4xl md:text-5xl font-display font-black text-neutral-900 mb-1 flex">
-                  <TextRepel text="95/100" radius={80} strength={25} />
+                  <TextRepel text="Top 6%" radius={80} strength={25} />
                 </span>
-                <span className="text-xs font-bold uppercase tracking-widest text-neutral-500">CS Distinction</span>
+                <span className="text-xs font-bold uppercase tracking-widest text-neutral-500">IEEE AI Arena 2.0</span>
               </div>
             </div>
           </div>

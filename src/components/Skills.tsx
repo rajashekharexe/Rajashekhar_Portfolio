@@ -165,9 +165,9 @@ export function Skills() {
           {/* ② Stats */}
           <div className="flex flex-wrap gap-2.5">
             {[
+              { emoji: '🥇', value: '1st Prize', label: 'INVICTUS 26-27' },
               { emoji: '🥈', value: '2nd Place', label: 'IEEE GAMEATHON' },
               { emoji: '🏆', value: 'Top 6%',    label: 'IEEE AI Arena 2.0' },
-              { emoji: '🎯', value: '95/100',    label: 'Class 12 CS' },
               { emoji: '🎓', value: '2027',      label: 'BCA Final Year' },
             ].map(s => (
               <div key={s.label} className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-neutral-100 shadow-sm">

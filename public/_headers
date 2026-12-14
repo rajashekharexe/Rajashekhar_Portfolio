@@ -1,0 +1,36 @@
+# Cloudflare Pages Custom HTTP Headers
+
+# Global security headers
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# 3D WebGL assets & textures
+/*.glb
+  Content-Type: model/gltf-binary
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+# Hashed production assets (Vite /assets)
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Fonts
+/*.otf
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+# PDF Documents
+/*.pdf
+  Content-Type: application/pdf
+  Cache-Control: public, max-age=86400
+
+# Web Manifest / Favicons
+/favicon.*
+  Cache-Control: public, max-age=604800

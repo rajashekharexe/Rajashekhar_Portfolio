@@ -124,7 +124,7 @@ export function Hero({ isReady = true }: { isReady?: boolean }) {
               }}
             >
               <p className="text-sm font-medium text-black max-w-[340px] mb-3 leading-relaxed">
-                Final-year BCA student architecting scalable database schemas, responsive UI workflows, and modern 3D WebGL experiences. 2nd Place Winner at IEEE GAMEATHON.
+                Final-year BCA student architecting scalable database schemas, responsive UI workflows, and modern 3D WebGL experiences. 1st Prize at INVICTUS 2026-27 &amp; 2nd Place at IEEE GAMEATHON.
               </p>
               <div className="flex items-center flex-wrap gap-6 text-black font-semibold text-sm">
                 <a 

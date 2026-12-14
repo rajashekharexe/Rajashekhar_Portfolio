@@ -23,6 +23,14 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "Splitly",
+    subtitle: "1st Prize Winner — INVICTUS 2026-27 (Reverse Engineering)",
+    description: "Reverse-engineered and built a 100% free, India-ready group expense tracker (Web + Capacitor Android APK) during the National Level Technical Fest at BLDEA CET. Engineered real-time Firebase RTDB multi-device sync via 6-character invite codes, integer-paise Largest-Remainder splits across 5 modes, and scannable UPI QR settlements.",
+    tech: ["React", "TypeScript", "Firebase RTDB", "Capacitor APK", "Tailwind CSS", "Cloudflare Pages"],
+    image: "/project-splitly.png",
+    link: "https://splitlyy.pages.dev"
+  },
+  {
     title: "Apex",
     subtitle: "AI-Powered Career Planning Platform",
     description: "Designed the end-to-end system architecture and user experience for a 3D career roadmap platform that synthesizes adaptive 30-day technical curriculums via LLM APIs. Built in React Three Fiber with geometry instancing sustaining locked 60 FPS performance.",
