@@ -203,9 +203,9 @@ def build_resume(output_docx: str) -> None:
     p_sum.paragraph_format.line_spacing = 1.11
     format_run(
         p_sum.add_run(
-            "Microsoft Certified Azure AI Developer and final-year BCA student with hands-on experience in HTML, CSS, Firebase, MongoDB, React, and TypeScript. "
-            "Built and deployed production web and Android apps on Cloudflare Pages, Vercel, and Firebase. "
-            "1st Prize winner at INVICTUS 2026-27, 2nd Place at IEEE GAMEATHON, and Top 6% at IEEE AI Arena 2.0. Seeking a Web Development or Full-Stack Internship."
+            "Final-year BCA student and full-stack builder shipping privacy-first WebAssembly platforms (450+ browser tools), real-time Firebase web/Android apps, and 3D WebGL experiences. "
+            "Strong in database schemas, auth security rules, and AI-assisted React, Next.js, and TypeScript workflows backed by 1,400+ unit and E2E tests. "
+            "Seeking a Web Development or Full-Stack Internship."
         ),
         size_pt=8.9,
         color_rgb=(0x1E, 0x29, 0x3B),
