@@ -232,11 +232,11 @@ def build_resume(output_docx: str) -> None:
 
     add_project_block(
         doc,
-        title="IzzyKit",
+        title="ExactToolkit",
         role_desc="9-Studio Privacy-First Browser Platform (450+ Tools)",
         tech_str="Next.js 15, React 19, TypeScript, Turborepo, WebAssembly, ONNX Runtime, Playwright, Cloudflare Pages",
-        live_url="https://izzykit.pages.dev",
-        live_label="izzykit.pages.dev",
+        live_url="https://exacttoolkit.com",
+        live_label="exacttoolkit.com",
         github_url=None,
         space_before=5.0,
         bullets=[
