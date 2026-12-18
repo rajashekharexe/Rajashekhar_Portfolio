@@ -203,9 +203,9 @@ def build_resume(output_docx: str) -> None:
     p_sum.paragraph_format.line_spacing = 1.11
     format_run(
         p_sum.add_run(
-            "Final-year BCA student and full-stack builder shipping privacy-first WebAssembly platforms (450+ browser tools), real-time Firebase web/Android apps, and 3D WebGL experiences. "
-            "Strong in database schemas, auth security rules, and AI-assisted React, Next.js, and TypeScript workflows backed by 1,400+ unit and E2E tests. "
-            "Seeking a Web Development or Full-Stack Internship."
+            "Final-year BCA student and full-stack web developer who turns ideas into fast, reliable products, from browser-based tools and real-time Android apps to interactive 3D websites. "
+            "Comfortable handling databases, user authentication, security rules, and testing from planning to launch. "
+            "Looking for a Web Development or Full-Stack Internship to build real-world products with a development team."
         ),
         size_pt=8.9,
         color_rgb=(0x1E, 0x29, 0x3B),
