@@ -23,6 +23,15 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "ExactToolkit",
+    subtitle: "9-Studio Privacy-First Browser Platform (450+ Tools)",
+    description: "Architected a 9-studio Turborepo monorepo delivering 450+ zero-upload client-side tools (PDF, Image, Video, Audio, AI, Data, Dev & Finance) powered by WebAssembly, Web Workers, ONNX neural matting, and WebCodecs—exported statically on Cloudflare Pages.",
+    tech: ["Next.js 15", "React 19", "TypeScript", "Turborepo", "WebAssembly", "ONNX Runtime", "Cloudflare Pages"],
+    image: "/project-exacttoolkit.png",
+    gif: "/project-exacttoolkit.png",
+    link: "https://exacttoolkit.com"
+  },
+  {
     title: "Splitly",
     subtitle: "1st Prize Winner — INVICTUS 2026-27 (Reverse Engineering)",
     description: "Reverse-engineered and built a 100% free, India-ready group expense tracker (Web + Capacitor Android APK) during the National Level Technical Fest at BLDEA CET. Engineered real-time Firebase RTDB multi-device sync via 6-character invite codes, integer-paise Largest-Remainder splits across 5 modes, and scannable UPI QR settlements.",
